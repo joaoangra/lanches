@@ -33,7 +33,7 @@ export default function Detalhes() {
         keyExtractor={(item, index) => index.toString()}
         renderItem={({ item }) => <Text style={styles.ingrediente}>• {item}</Text>}
       />
-      <Button title="Voltar" onPress={router.back} color="rgba(255, 187, 0, 1)" />
+      <Button title="Voltar." onPress={router.back} color="rgba(255, 187, 0, 1)" />
     </View>
   );
 }
